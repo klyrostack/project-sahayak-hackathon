@@ -1,0 +1,15 @@
+{
+  "name": "sahayak",
+  "version": "1.0.0",
+  "description": "Sahayak — Voice-First 1930 Cybercrime Intake & Officer Pre-Call Handoff System",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

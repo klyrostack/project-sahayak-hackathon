@@ -1,0 +1,6 @@
+node_modules/
+.env
+data/cases.json
+data/officers.json
+*.log
+.DS_Store
